@@ -137,7 +137,7 @@ class SeoGuidesTest extends TestCase
             'status' => 'published', 'published_at' => '2026-01-01 00:00:00', 'created_at' => '2026-01-01 00:00:00']);
 
         $html = $this->get('/blog/' . $slug)->assertOk()
-            ->assertSee('<title>Advantages of MBBS in China for International Students 2026–27</title>', false)
+            ->assertSee('<title>Study Medicine in China: Advantages for International Students</title>', false)
             ->assertSee('Planning for 2027?', false)
             ->getContent();
         $this->assertStringContainsString('<h1>' . $title . '</h1>', $html); // visible heading unchanged

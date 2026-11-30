@@ -3,9 +3,9 @@
 $s = require __DIR__ . '/_shared.php';
 
 return [
-    'updated' => '2026-11-20',
-    'title' => 'After MBBS in China: Career Paths, Licensing Exams and Next Steps',
-    'description' => 'What to do after MBBS in China: PMDC NRE, FMGE/NExT, BMDC, Nepal and Sri Lanka exams, USMLE, PLAB, Gulf licensing, postgraduate study and a year-by-year plan.',
+    'updated' => '2026-11-30',
+    'title' => 'After MBBS in China: PMDC NRE, FMGE, USMLE, PLAB and Careers',
+    'description' => 'What to do after MBBS in China: Pakistan NRE, India FMGE, USMLE, PLAB, Gulf licensing and postgraduate study, with a year-by-year plan and the checks to make.',
     'keywords' => 'after MBBS in China, career after MBBS in China, USMLE after MBBS in China, PLAB after MBBS in China, NRE after MBBS in China, FMGE after MBBS in China, NExT after MBBS in China, can MBBS from China practise in Pakistan, can MBBS from China practise in India, what after MBBS in China, Xinjiang Medical University',
     'eyebrow' => 'Guide to life after graduation',
     'h1' => 'After MBBS in China: Career Paths, Licensing Exams and a Plan',

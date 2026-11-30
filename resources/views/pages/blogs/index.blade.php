@@ -6,7 +6,7 @@
         <section class="blog-hero">
             <div class="container">
                 <span class="ds-eyebrow" style="color:#ffd0d2">Insights &amp; Stories</span>
-                <h1 data-i18n="blogs.hero_title">XJMU Blog</h1>
+                <h1 data-i18n="blogs.hero_title">MBBS in China Blog: Guides and News from XJMU</h1>
                 <p data-i18n="blogs.hero_desc">Welcome to Xinjiang Medical University's official blog. Stay updated with the latest news, announcements, student life, campus events, and everything you need to know about studying MBBS in China.</p>
             </div>
         </section>

@@ -3,9 +3,9 @@
 $s = require __DIR__ . '/_shared.php';
 
 return [
-    'updated' => '2026-11-16',
-    'title' => 'MBBS in China for Pakistani Students 2027 | MOE Listed XJMU',
-    'description' => 'MBBS in China for Pakistani students 2027: eligibility after FSc, fees, intakes, recognition and licensing at home, travel from Islamabad, and how to apply to XJMU.',
+    'updated' => '2026-11-30',
+    'title' => 'MBBS in China for Pakistani Students 2027: Fees in PKR, PMDC, NRE',
+    'description' => 'MBBS in China for Pakistani students 2027: eligibility after FSc, fees in rupees, PMDC and NRE rules, MDCAT, travel from Islamabad and how to apply to XJMU.',
     'keywords' => 'MBBS in China for Pakistani students, MBBS in China for Pakistani students 2027, MBBS in China after FSc, MBBS in China fees for Pakistani students, MOE listed MBBS, registered MBBS university in China, English taught MBBS, MBBS in China',
     'eyebrow' => 'Guide for students from Pakistan',
     'h1' => 'MBBS in China for Pakistani Students 2027',

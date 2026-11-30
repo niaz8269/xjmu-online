@@ -3,9 +3,9 @@
 $s = require __DIR__ . '/_shared.php';
 
 return [
-    'updated' => '2026-11-20',
-    'title' => 'WHO Listed Medical Universities in China 2027 | WDOMS & ECFMG Guide',
-    'description' => 'WHO listed medical universities in China for 2027: what WDOMS listing means, how to search it, ECFMG and USMLE rules, and why you also need the MOE list.',
+    'updated' => '2026-11-30',
+    'title' => 'Is Your China Medical University WHO Listed? WDOMS and ECFMG Check',
+    'description' => 'How to check a Chinese medical university in the WHO World Directory (WDOMS), what ECFMG eligibility means for USMLE, and why you also need the MOE list.',
     'keywords' => 'WHO listed medical universities in China, WDOMS listed universities China, WHO approved MBBS universities in China, is Xinjiang Medical University WHO recognised, ECFMG eligible medical schools China, World Directory of Medical Schools China, WHO recognised medical universities China 2027, MOE listed MBBS, MBBS in China 2027',
     'eyebrow' => 'Recognition guide for 2027 applicants',
     'h1' => 'WHO Listed Medical Universities in China 2027',

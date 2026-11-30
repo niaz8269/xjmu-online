@@ -3,9 +3,9 @@
 $s = require __DIR__ . '/_shared.php';
 
 return [
-    'updated' => '2026-11-16',
-    'title' => 'MOE Listed Universities in China 2027 | Official List of 43 (MBBS)',
-    'description' => 'List of MOE listed universities in China for 2027 applicants: all 43 approved English taught MBBS universities with seats, the rules and how to verify one.',
+    'updated' => '2026-11-30',
+    'title' => 'MOE Listed Universities in China 2027: All 43 with Seats (MBBS)',
+    'description' => 'All 43 MOE listed universities approved for English-taught MBBS (2,790 seats, notice of 1 June 2026): the full table, the rules and how to check a university.',
     'keywords' => 'MOE listed university in China, List of MOE listed universities, MOE listed universities in China 2027, MOE listed MBBS, MOE listed MBBS universities in China, registered MBBS university in China, MOE approved medical universities China, 43 MOE listed universities, MBBS in China 2027',
     'eyebrow' => 'Official list for 2027 applicants',
     'h1' => 'List of MOE Listed Universities in China 2027',

@@ -5,7 +5,7 @@
 return [
     'home' => [
         'page_title' => 'MBBS in China 2027 | Xinjiang Medical University',
-        'page_description' => 'Study MBBS in China at Xinjiang Medical University — WHO & MOE-listed, English-medium medical degree with affordable fees.  ECFMG eligible and WDOMS listed. Apply for the September 2027 intake.',
+        'page_description' => 'Apply for MBBS in China 2027 at Xinjiang Medical University: MOE listed, English-taught, ECFMG eligible. First-year package ¥49,950. Two intakes a year.',
         'page_keywords' => 'MBBS in China, Xinjiang Medical University, XJMU, study medicine China, MBBS 2027, MBBS 2026, MBBS fees China, CSC scholarship, English medium MBBS, WHO recognized medical university China, MBBS for international students',
         'page_url' => 'https://xjmu.online/',
         'page_image' => 'https://xjmu.online/images/logo.png',
@@ -22,8 +22,8 @@ return [
         'page_css' => ['css/design-system.css', 'css/about.css'],
     ],
     'mbbs' => [
-        'page_title' => 'MBBS in China at Xinjiang Medical University | Fees 2027',
-        'page_description' => 'Complete guide to the MBBS program at Xinjiang Medical University — 6-year English-medium degree, WHO & MOE-listed, ECFMG eligible. Curriculum, eligibility, fees (~¥49,950 first year) and how to apply for the September 2027 intake.',
+        'page_title' => 'MBBS in China at XJMU 2027 | 6-Year English MBBS from ¥49,950',
+        'page_description' => '6-year English-taught MBBS at Xinjiang Medical University: MOE listed, ECFMG eligible, ¥49,950 first-year package. Eligibility, curriculum and how to apply for 2027.',
         'page_keywords' => 'MBBS in China, MBBS at Xinjiang Medical University, XJMU MBBS, study MBBS China, English medium MBBS, MBBS fees China, MBBS duration, WHO recognized MBBS China, MBBS admission 2027',
         'page_url' => 'https://xjmu.online/mbbs',
         'page_image' => 'https://xjmu.online/images/logo.png',
@@ -31,8 +31,8 @@ return [
         'page_css' => ['css/design-system.css', 'css/mbbs.css'],
     ],
     'programs' => [
-        'page_title' => 'MBBS & Medical Programs | Xinjiang Medical University',
-        'page_description' => 'Explore 32+ programs at XJMU — MBBS, Master\'s, and Doctoral degrees. Study medicine in China with English-medium instruction. Applications open for 2027.',
+        'page_title' => 'Programs at XJMU | English-Taught MBBS, Master & Doctoral Degrees',
+        'page_description' => 'Explore 32+ programs at Xinjiang Medical University: English-taught MBBS plus Master and Doctoral degrees for international students. Applications open for 2027.',
         'page_keywords' => 'Xinjiang Medical University programs, MBBS in China, medical programs China, study medicine China, medical university China, MBBS degree China, medical education China, study abroad China, international medical programs, Chinese medical university',
         'page_url' => 'https://xjmu.online/programs',
         'page_image' => 'https://xjmu.online/images/logo.png',
@@ -40,8 +40,8 @@ return [
         'page_css' => ['css/design-system.css', 'css/programs.css'],
     ],
     'admissions' => [
-        'page_title' => 'MBBS Admissions | Xinjiang Medical University',
-        'page_description' => 'Apply to XJMU for MBBS in China. Explore admission requirements, key deadlines, tuition fees, and scholarship options for international medical students.',
+        'page_title' => 'MBBS Admissions 2027 | Requirements, Deadlines & Fees | XJMU',
+        'page_description' => 'How to get into MBBS at Xinjiang Medical University in 2027: 60% in physics, chemistry and biology, age 18–35, documents, deadlines, fees and scholarships.',
         'page_keywords' => 'Xinjiang Medical University admissions, MBBS admission China, medical university application, study medicine China, admission requirements, application process, tuition fees, scholarships China',
         'page_url' => 'https://xjmu.online/admissions',
         'page_image' => 'https://xjmu.online/images/logo.png',
@@ -49,8 +49,8 @@ return [
         'page_css' => ['css/design-system.css', 'css/admissions.css'],
     ],
     'fees' => [
-        'page_title' => 'MBBS Fees in China 2027 | Xinjiang Medical University Tuition & Cost',
-        'page_description' => 'Complete MBBS fees in China at Xinjiang Medical University — first-year package ~¥49,950 (≈US$7,000), tuition, hostel, insurance and cost of living. Transparent 2027 fee structure with no hidden charges.',
+        'page_title' => 'MBBS Fees in China 2027 | XJMU: ¥49,950 First Year, ¥35,950 After',
+        'page_description' => 'XJMU MBBS fees for 2027: ¥49,950 first-year package (about USD 7,000), then ¥35,950 a year. What tuition, hostel, insurance and visa costs include.',
         'page_keywords' => 'china mbbs fees, MBBS fees in China, Xinjiang Medical University fees, XJMU tuition, MBBS cost in China, cheapest MBBS in China, MBBS China fee structure 2027, study MBBS China cost',
         'page_url' => 'https://xjmu.online/fees',
         'page_image' => 'https://xjmu.online/images/logo.png',
@@ -58,8 +58,8 @@ return [
         'page_css' => ['css/design-system.css', 'css/fees.css'],
     ],
     'scholarships' => [
-        'page_title' => 'XJMU Scholarships | CSC & Merit Awards 2027',
-        'page_description' => 'Discover XJMU scholarships — CSC government awards, merit scholarships, and provincial grants for international MBBS students in China. Apply for 2027.',
+        'page_title' => 'XJMU Scholarships 2027 | CSC & Xinjiang Government Awards',
+        'page_description' => 'XJMU scholarships 2027: the Chinese Government (CSC) award covers tuition, accommodation, insurance and a ¥30,000 yearly stipend. Eligibility and how to apply.',
         'page_keywords' => 'XJMU scholarships, CSC scholarship China, MBBS scholarship China, funded medical programs China, Xinjiang Medical University scholarship, government scholarship China, international student scholarship, merit scholarship MBBS',
         'page_url' => 'https://xjmu.online/scholarships',
         'page_image' => 'https://xjmu.online/images/logo.png',

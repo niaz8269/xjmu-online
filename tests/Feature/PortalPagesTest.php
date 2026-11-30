@@ -114,7 +114,7 @@ class PortalPagesTest extends PortalCase
     {
         $r = $this->get('/adm-HtApply');
         $r->assertOk()
-            ->assertSee('<title>How to Apply | MBBS Admissions | XJMU</title>', false)
+            ->assertSee('<title>How to Apply for MBBS in China | XJMU Application Steps 2027</title>', false)
             ->assertSee('Xinjiang Medical University — How to Apply')
             ->assertSee('Application Deadlines');
         $this->get('/adm-HtApply.php')->assertStatus(301)->assertRedirect(url('/adm-HtApply'));
