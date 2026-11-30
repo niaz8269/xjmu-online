@@ -3,7 +3,7 @@
 $s = require __DIR__ . '/_shared.php';
 
 return [
-    'updated' => '2026-11-22',
+    'updated' => '2026-11-30',
     'title' => 'MBBS in China Without MDCAT 2027: PMDC Rules, NRE and Checks',
     'description' => 'Is MDCAT required for MBBS in China? What XJMU asks for admission, what PMDC asks of foreign medical graduates (NRE, house job), and what to check before a deposit.',
     'keywords' => 'MBBS in China without MDCAT, is MDCAT required for MBBS in China, PMDC rules for foreign medical graduates, PMDC recognised universities in China, NRE exam after MBBS in China, is Chinese MBBS valid in Pakistan, MBBS abroad without MDCAT, PMDC student registration certificate, Xinjiang Medical University',
@@ -142,7 +142,7 @@ return [
                 "The PMDC guidelines say that a student who does not follow them becomes ineligible to sit the NRE. Preparation is wasted if a missing certificate stops you at the door. Sort out the paperwork first.",
             ]],
         ], 'img' => ['src' => 'assets/images/library.webp', 'alt' => 'MBBS students studying in the Xinjiang Medical University library to prepare for the PMDC NRE exam', 'caption' => 'Steady study through the degree is the best preparation for the NRE.'],
-        'link' => ['after-mbbs-in-china', 'Read the guide to life after MBBS in China']],
+        'link' => ['blog/pmdc-nre-2026-foreign-medical-graduates-mbbs-in-china', 'NRE Step II dates and exam format (November 2026)']],
 
         ['id' => 'house-job', 'eyebrow' => 'After the NRE', 'h' => 'House job and registration in Pakistan', 'p' => [
             "Passing the NRE is not the last step. According to the House Job section of the PMDC website FAQs, checked November 2026, a one-year house job is mandatory for a full licence, and it must be done in a teaching hospital accredited and recognised by the Council.",
