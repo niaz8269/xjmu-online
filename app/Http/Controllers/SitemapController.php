@@ -13,6 +13,7 @@ class SitemapController extends Controller
         ['/programs',       'weekly',  '0.9'],
         ['/admissions',     'weekly',  '0.9'],
         ['/fees',           'monthly', '0.9'],
+        ['/xjmu-facts-and-sources', 'monthly', '0.9'],
         ['/adm-HtApply',    'monthly', '0.8'],
         ['/about',          'monthly', '0.8'],
         ['/contact',        'monthly', '0.8'],

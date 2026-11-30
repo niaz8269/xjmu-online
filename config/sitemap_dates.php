@@ -10,6 +10,7 @@ return [
     '/programs' => '2026-11-25',
     '/admissions' => '2026-11-22',
     '/fees' => '2026-11-25',
+    '/xjmu-facts-and-sources' => '2026-12-01',
     '/adm-HtApply' => '2026-11-25',
     '/about' => '2026-11-17',
     '/contact' => '2026-11-25',

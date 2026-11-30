@@ -63,6 +63,10 @@ foreach (['news' => '/events', 'careers' => '/be-our-partner', 'research' => '/b
     Route::permanentRedirect('/' . $uri, $target);
     Route::permanentRedirect('/' . $uri . '.php', $target);
 }
+// ---- fact sheet for readers and AI tools ----
+$cacheable(Route::get('/xjmu-facts-and-sources', [\App\Http\Controllers\FactsController::class, 'show']));
+Route::get('/llms.txt', [\App\Http\Controllers\FactsController::class, 'llms']);
+
 // ---- SEO keyword landing pages (config/seo_guides.php) ----
 foreach (array_keys(config('seo_guides', [])) as $guideSlug) {
     $cacheable(Route::get('/' . $guideSlug, [\App\Http\Controllers\GuideController::class, 'show'])->defaults('slug', $guideSlug));
