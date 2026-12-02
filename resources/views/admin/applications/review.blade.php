@@ -4,7 +4,7 @@
 @php
   $status = (string) ($app['status'] ?? '');
   $submitted = !empty($app['is_submitted']);
-  $badge = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning'][$status] ?? 'secondary';
+  $badge = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning', 'In Progress' => 'info'][$status] ?? 'secondary';
   $uid = (int) $app['user_id'];
   $label = fn (string $key) => ucfirst(str_replace('_', ' ', $key));
   $groups = [
@@ -118,6 +118,7 @@
         <select class="form-select" name="status" id="status" required>
           <option value="">-- Select --</option>
           <option value="Pending" {{ $app['status'] === 'Pending' ? 'selected' : '' }}>Pending</option>
+          <option value="In Progress" {{ $app['status'] === 'In Progress' ? 'selected' : '' }}>In Progress</option>
           <option value="Approved" {{ $app['status'] === 'Approved' ? 'selected' : '' }}>Approved</option>
           <option value="Rejected" {{ $app['status'] === 'Rejected' ? 'selected' : '' }}>Rejected</option>
         </select>

@@ -100,9 +100,9 @@
       @foreach ($users as $index => $user)
         @php
           $dm = $degreeMajorData[$user['id']] ?? null;
-          $isSubmitted = !empty($user['is_submitted']) || in_array((string) ($user['status'] ?? ''), ['Pending', 'Approved', 'Rejected', 'Submitted'], true);
+          $isSubmitted = !empty($user['is_submitted']) || in_array((string) ($user['status'] ?? ''), ['Pending', 'In Progress', 'Approved', 'Rejected', 'Submitted'], true);
           $st = (string) ($user['status'] ?? '');
-          $color = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning'][$st] ?? 'secondary';
+          $color = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning', 'In Progress' => 'info'][$st] ?? 'secondary';
           $hasApp = $dm !== null || $isSubmitted || $st !== '';
         @endphp
         <tr>

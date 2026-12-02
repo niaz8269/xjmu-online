@@ -79,6 +79,12 @@ class AdminApplicationsTest extends TestCase
         $this->assertSame('Rejected', $row->status);
         $this->assertSame('missing docs', $row->admin_remark);
 
+        // In Progress is a review status: offered in the dropdown, saved, and the application still counts as submitted
+        $this->withSession($s)->get('/admin/review_application?id=' . $uid)->assertSee('<option value="In Progress"', false);
+        $this->withSession($s)->post('/admin/review_application?id=' . $uid, ['status' => 'In Progress', 'admin_remark' => ''])->assertRedirect('/admin/applications');
+        $this->assertSame('In Progress', DB::table('applications')->where('user_id', $uid)->value('status'));
+        $this->withSession($s)->get('/admin/review_application?id=' . $uid)->assertSee('<option value="In Progress" selected', false);
+
         // unknown status falls back to Pending
         $this->withSession($s)->post('/admin/review_application?id=' . $uid, ['status' => 'Bogus', 'admin_remark' => ''])->assertRedirect('/admin/applications');
         $this->assertSame('Pending', DB::table('applications')->where('user_id', $uid)->value('status'));

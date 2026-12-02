@@ -53,7 +53,7 @@
                 <tbody>
                     @foreach ($applications as $index => $row)
                         @php
-                            $submitted = !empty($row['is_submitted']) || in_array((string)($row['status'] ?? ''), ['Pending', 'Approved', 'Rejected', 'Submitted'], true);
+                            $submitted = !empty($row['is_submitted']) || in_array((string)($row['status'] ?? ''), ['Pending', 'In Progress', 'Approved', 'Rejected', 'Submitted'], true);
                             $formId = 'status-form-' . (int) $row['id'];
                             $programme = trim((string) ($row['degree_applying_for'] ?? ''));
                             $major = trim((string) ($row['major_applying_for'] ?? ''));

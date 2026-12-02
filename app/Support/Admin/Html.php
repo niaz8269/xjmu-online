@@ -8,7 +8,7 @@ class Html
     /** Bootstrap status badge (was status_badge() in dashboard.php). Returns safe HTML: print with {!! !!}. */
     public static function statusBadge(?string $status): string
     {
-        $map = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning', 'draft' => 'secondary'];
+        $map = ['Approved' => 'success', 'Rejected' => 'danger', 'Pending' => 'warning', 'In Progress' => 'info', 'draft' => 'secondary'];
         $cls = $map[$status] ?? 'secondary';
         return '<span class="badge text-bg-' . $cls . '">' . e(ucfirst($status ?: 'draft')) . '</span>';
     }

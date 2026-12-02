@@ -16,10 +16,10 @@ class ApplicationsController extends AdminController
 {
     use OpsHelpers;
 
-    private const SUBMITTED_STATUSES = "'Pending','Approved','Rejected','Submitted'";
+    private const SUBMITTED_STATUSES = "'Pending','In Progress','Approved','Rejected','Submitted'";
 
     /** The review statuses an admin can set (same list as the review page). */
-    public const REVIEW_STATUSES = ['Pending', 'Approved', 'Rejected'];
+    public const REVIEW_STATUSES = ['Pending', 'In Progress', 'Approved', 'Rejected'];
 
     /** Document slots of the application form (same ids and names as the applicant's form). */
     public const DOCUMENT_NAMES = [
@@ -236,7 +236,7 @@ class ApplicationsController extends AdminController
 
         if ($request->isMethod('post')) {
             $newStatus = $this->post($request, 'status');
-            if (! in_array($newStatus, ['Pending', 'Approved', 'Rejected'], true)) {
+            if (! in_array($newStatus, self::REVIEW_STATUSES, true)) {
                 $newStatus = 'Pending';
             }
             $adminRemark = trim($this->post($request, 'admin_remark'));

@@ -6,6 +6,8 @@
     <p>The admissions office will contact you with the next steps for your admission documents and visa.</p>
   @elseif ($status === 'Rejected')
     <p>Thank you for applying to Xinjiang Medical University. After reviewing your application, we are not able to approve it at this time.</p>
+  @elseif ($status === 'In Progress')
+    <p>Your application to Xinjiang Medical University is now <strong>in progress</strong>. The admissions office has started working on it.</p>
   @else
     <p>The admissions office has added a message to your application.</p>
   @endif
