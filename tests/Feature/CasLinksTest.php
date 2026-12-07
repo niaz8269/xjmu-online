@@ -48,4 +48,10 @@ class CasLinksTest extends TestCase
         $this->assertStringContainsString('<p>' . self::LINK . 'Study in China</a> with us. Study in China is popular.</p>', $html);
         $this->assertSame($content, Blog::query()->where('slug', 'cas-post')->value('content'));
     }
+
+    public function test_fees_guide_links_one_descriptive_phrase_to_the_cas_fee_guide(): void
+    {
+        $html = $this->get('/mbbs-in-china-fees-2027')->assertOk()->getContent();
+        $this->assertSame(1, substr_count($html, '<a href="https://cas.moe/site/mbbs-in-china" target="_blank" rel="noopener">published fees of the other approved universities</a>'));
+    }
 }
