@@ -135,7 +135,12 @@
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <!-- Fonts (moved out of the CSS @import chain for faster rendering) -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" media="print" onload="this.media='all';this.onload=null;">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"></noscript>
+    @if (!empty($page_preload))
+    <!-- The largest image on this page, fetched at once instead of after the CSS -->
+    <link rel="preload" as="image" href="{{ $page_preload }}" fetchpriority="high">
+    @endif
 
     <!-- i18n engine (deferred — runs after DOM is parsed) -->
     <script src="{!! $siteHead['i18n_js'] !!}" defer></script>

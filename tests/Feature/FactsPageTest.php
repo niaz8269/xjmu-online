@@ -71,4 +71,21 @@ class FactsPageTest extends TestCase
     {
         return preg_replace('/[^A-Za-z0-9 ]+/', ' ', $s);
     }
+
+    public function test_home_preloads_its_hero_image_and_google_fonts_do_not_block_rendering(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+
+        $this->assertMatchesRegularExpression('~<link rel="preload" as="image" href="[^"]*images/campus3\.webp" fetchpriority="high">~', $html);
+        $this->assertStringContainsString("media=\"print\" onload=\"this.media='all'", $html);
+        // every Google Fonts stylesheet outside <noscript> loads as print first, so it cannot block rendering
+        $withoutNoscript = preg_replace('~<noscript>.*?</noscript>~s', '', $html);
+        preg_match_all('~<link[^>]*fonts\.googleapis\.com/css2[^>]*>~', $withoutNoscript, $fonts);
+        $this->assertNotEmpty($fonts[0]);
+        foreach ($fonts[0] as $tag) {
+            $this->assertStringContainsString('media="print"', $tag);
+        }
+        // other pages are not given a preload
+        $this->assertStringNotContainsString('rel="preload" as="image"', $this->get('/fees')->getContent());
+    }
 }

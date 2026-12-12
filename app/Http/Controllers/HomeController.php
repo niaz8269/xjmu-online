@@ -65,6 +65,7 @@ class HomeController extends Controller
     private function render(bool $formSubmitted, string $successMessage)
     {
         return view('pages.index', config('public_pages.home') + $this->page->data() + [
+            'page_preload' => get_absolute_url('images/campus3.webp'),
             'formSubmitted' => $formSubmitted,
             'successMessage' => $successMessage,
         ]);
